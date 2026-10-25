@@ -69,7 +69,7 @@ def _field_from_annotation(
             required=False,
         )
 
-    if annotation in (float, int):
+    if annotation is float or annotation is int:
         return forms.FloatField(
             initial=default,
             label=label,
